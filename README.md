@@ -1,4 +1,4 @@
-## Hi, I'm Daibai Yu 👋
+### About me
 
 Robotics & embedded engineer. I build robots end to end — from motor control and sensor drivers on the microcontroller, up to perception and navigation on ROS2.
 
